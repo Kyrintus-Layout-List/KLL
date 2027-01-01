@@ -1,0 +1,24 @@
+{
+    "id": 154894715,
+    "name": "DISLOCATED",
+    "author": "mastersensi",
+    "creators": ["mastersensi"],
+    "verifier": "mastersensi",
+    "verification": "https://drive.google.com/file/d/1Mq_UkHewU6vCN51g4AbpvxSw_dbF9GOJ/view?usp=sharing",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "empty",
+            "link": "also empty",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "empty",
+            "link": "also empty",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+}
