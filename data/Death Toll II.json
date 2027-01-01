@@ -1,0 +1,24 @@
+{
+    "id": 154894853,
+    "name": "Death Toll II",
+    "author": "mastersensi",
+    "creators": ["mastersensi"],
+    "verifier": "mastersensi",
+    "verification": "https://drive.google.com/file/d/1TxcjM_xJLVDo_m0M-wR1XjpilPFaYvHb/view?usp=sharing",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "empty",
+            "link": "also empty",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "empty",
+            "link": "also empty",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+}
